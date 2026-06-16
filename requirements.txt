@@ -1,0 +1,5 @@
+# Requirements for the Graph Coloring Exam Scheduling Project
+# Dépendances pour le projet de planification d'examens par coloration de graphes
+
+networkx==3.2
+matplotlib==3.8.2
